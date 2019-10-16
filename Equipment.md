@@ -19,8 +19,9 @@ This page lists the resources available at institutions who participate in the I
 * Vicon Mo-Cap System (2)
 
 ## University of Westminster
+## XR Lab
 * Vive Index w/ Knuckles (3)
-* Vive Pro w/ Eye w/ Wireless Adapter (1)
+* Vive Pro Eye w/ Wireless Adapter (1)
 * Vive w/ Wands w/ Deluxe Audio Strap (2)
 * Vive w/ Wands (3)
 * Vive Trackers 2019 (4)
