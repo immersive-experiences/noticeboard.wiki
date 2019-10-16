@@ -11,12 +11,12 @@ This page lists the resources available at institutions who participate in the I
 * VR PCs (4)
 * VR Laptop (1)
 * Leap Motions (2)
-* Vicon Mo-Cap System (2)
 
 ### CogSci: Cognitive Science
 * Oculus DK2 (1)
 * Samsung Gear w/ Galaxy S7 (11)
 * VR PCs (2)
+* Vicon Mo-Cap System (2)
 
 ## University of Westminster
 * Vive Index w/ Knuckles (3)
