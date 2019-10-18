@@ -8,14 +8,14 @@ This page lists the resources available at institutions who participate in the I
 * Vive Trackers (3)
 * Vive Wireless Adapter (1)
 * Oculus Rift S (1)
-* VR PCs (4)
-* VR Laptop (1)
+* VR PCs (4): GTX 1070 (1) GTX 1060 (1) ??? (?)
+* VR Laptop (1): ??? (?)
 * Leap Motions (2)
 
 ### CogSci: Cognitive Science
 * Oculus DK2 (1)
 * Samsung Gear w/ Galaxy S7 (11)
-* VR PCs (2)
+* VR PCs (2): GTX 1070 (2)
 * Vicon Mo-Cap System (2)
 
 ## University of Westminster
@@ -36,8 +36,8 @@ This page lists the resources available at institutions who participate in the I
 * i-glasses Personal Display System (1)
 * Microsoft HoloLens 1 (1)
 * Microsoft HoloLens 2 (2)
-* VR PC (10) Quadro P4000 (1) RTX 2080Ti (3) GTX 1080 (5) 1080Ti (1)
-* VR Laptop (6) GTX 1070 (2) RTX 2070 (4)
+* VR PC (10): Quadro P4000 (1) RTX 2080Ti (3) GTX 1080 (5) 1080Ti (1)
+* VR Laptop (6): GTX 1070 (2) RTX 2070 (4)
 * Mac Mini (2)
 * Occipital Structure Sensor (2)
 * Intel RealSense D415 Depth Camera (2)
