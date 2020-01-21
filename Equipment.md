@@ -10,7 +10,7 @@ This page lists the resources available at institutions who participate in the I
 * Oculus Rift S (1)
 * Oculus Quest (1)
 * VR PCs (4): GTX 1080 (2) GTX 1070 (1) GTX 1060 (1)
-* VR Laptop (1): ??? (?)
+* VR Laptop (1): GTX 1070
 * Leap Motions (2)
 * Ricoh Theta 360 Camera (1)
 
