@@ -9,7 +9,7 @@
 * Accessibility
 * Ethics
 * Solutionism
-# Cross-modal mapping
+* Cross-modal mapping
 
 ### Applications or Areas of XR
 * Inter-person communication and collaboration
